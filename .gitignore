@@ -1,0 +1,13 @@
+# Ignore generated keylogger log files containing potentially sensitive keystrokes
+keylog.txt
+*.log
+
+# Ignore Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating system files
+.DS_Store
+Thumbs.db
